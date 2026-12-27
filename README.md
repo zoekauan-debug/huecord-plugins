@@ -105,6 +105,7 @@
 | [**Ir para o início da conversa**](plugins/jump-to-top) | Adiciona um botão para pular até a primeira mensagem do chat. | [tralwdwdd](https://github.com/tralwdwd) | `1.0.4` |
 | [**Links sem rastreamento**](plugins/clear-urls) | Tira dos links os parâmetros de rastreamento, como utm e fbclid, ao ver, enviar ou editar mensagens. | [hakuxyz](https://github.com/hakuxyz), [nexpid](https://github.com/nexpid) | `1.0.4` |
 | [**Marcar tudo como lido**](plugins/read-all-notifications) | Botão abaixo das suas DMs que marca como lidos todos os canais dos servidores. | [unalivin](https://github.com/unalivin), [kemo](https://github.com/kem0x) | `1.1.2` |
+| [**Mensagem de hora em hora**](plugins/auto-mensagem) | Envia uma frase para uma conversa a cada 1 hora. | Kauan | `1.0.0` |
 | [**Menu ao segurar na pesquisa**](plugins/search-action-sheet) | Segurar um resultado da pesquisa abre o menu de opções da mensagem. | [tralwdwdd](https://github.com/tralwdwd) | `1.0.3` |
 | [**MiniGerente**](plugins/minigerente) | Faxina da conta: apague suas mensagens pelo ícone no topo de qualquer conversa ou servidor, feche DMs, saia de servidores e organize amigos e bloqueados. | HueCord | `2.1.1` |
 | [**Mostrar nome de usuário**](plugins/show-tag) | Mostra o nome de usuário (@) ao lado do nome exibido no chat, inclusive nas respostas. | bleelblep, [Cynosphere](https://github.com/Cynosphere) | `1.0.3` |
