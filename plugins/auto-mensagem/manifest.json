@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "kauan.auto-mensagem",
+  "name": "Mensagem de hora em hora",
+  "description": "Envia uma frase para uma conversa a cada 1 hora.",
+  "author": "Kauan",
+  "icon": "SendMessageIcon",
+  "version": "1.0.0",
+  "dependencies": {
+    "huecord.api": { "version": ">=1 <2" },
+    "discord": { "version": ">=350.2" }
+  },
+  "dist": { "script": "index.js" }
+}
